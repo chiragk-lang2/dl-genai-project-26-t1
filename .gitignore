@@ -1,0 +1,15 @@
+data/*
+!data/README.md
+
+*.pth
+*.pt
+*.h5
+*.keras
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+wandb/
+*.log
